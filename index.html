@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <title>Hextris</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0, minimal-ui" />
+  <link href="http://fonts.googleapis.com/css?family=Exo+2" rel="stylesheet" type="text/css" />
+  <link rel="stylesheet" href="./fa/css/font-awesome.min.css" />
+  <link rel="stylesheet" type="text/css" href="./style.css" />
+  <script type="text/javascript" src="./lib/keypress.min.js"></script>
+  <script type="text/javascript" src="./lib/jquery.js"></script>
+  <script type="text/javascript" src="./script.js"></script>
+ </head>
+ <body>
+  <canvas id="canvas"></canvas>
+  <div id="overlay" class="faded overlay"></div>
+  <div id="startBtn"></div>
+  <div id="helpScreen" class="unselectable">
+   <div id="inst_main_body"></div>
+  </div>
+  <img id="openSideBar" class="helpText" src="./images/btn_help.svg" />
+  <div class="faded overlay"></div>
+  <img id="pauseBtn" src="./images/btn_pause.svg" />
+  <img id="restartBtn" src="./images/btn_restart.svg" />
+  <div id="HIGHSCORE">HIGH SCORE</div>
+  <div id="highScoreInGameText">
+   <div id="highScoreInGameTextHeader">HIGH SCORE</div>
+   <div id="currentHighScore"></div>
+  </div>
+  <div id="gameoverscreen">
+   <div id="container">
+    <div id="gameOverBox" class="GOTitle">GAME OVER</div>
+    <div id="cScore">0</div>
+    <div id="highScoresTitle" class="GOTitle">HIGH SCORES</div>
+    <div class="score">
+     <span class="scoreNum">1.</span>
+     <div id="1place" style="display: inline">0</div>
+    </div>
+    <div class="score">
+     <span class="scoreNum">2.</span>
+     <div id="2place" style="display: inline">0</div>
+    </div>
+    <div class="score">
+     <span class="scoreNum">3.</span>
+     <div id="3place" style="display: inline">0</div>
+    </div>
+   </div>
+   <div id="bottomContainer">
+    <img id="restart" src="./images/btn_restart.svg" height="57px" />
+   </div>
+  </div>
+ </body>
+</html>

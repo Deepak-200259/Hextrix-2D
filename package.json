@@ -1,0 +1,15 @@
+{
+ "name": "hextrix-2d",
+ "private": true,
+ "version": "0.0.0",
+ "type": "module",
+ "scripts": {
+  "dev": "vite",
+  "build": "vite build && shx cp script.js dist/",
+  "preview": "vite preview"
+ },
+ "devDependencies": {
+  "shx": "^0.4.0",
+  "vite": "^6.2.6"
+ }
+}
